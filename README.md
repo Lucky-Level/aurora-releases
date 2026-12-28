@@ -6,7 +6,16 @@ A Aurora é uma assistente por voz, em português, para Windows. Você fala, ela
 
 ## Instalar
 
-Você precisa do Windows 10 ou 11 (64 bits) e da chave que vem com a compra.
+Você precisa da chave que vem com a compra e de um computador assim:
+
+| | Para funcionar bem | Abaixo disso |
+|---|---|---|
+| **Windows** | 10 ou 11, de 64 bits | Não roda em Windows ARM, Mac nem Linux |
+| **Processador** | Intel ou AMD com 4 núcleos ou mais, dos últimos anos | Mais antigo que isso não foi testado |
+| **Memória** | 16 GB | Com 8 GB ela abre, mas fica lenta. Com menos, ela avisa e não recomenda |
+| **Placa de vídeo** | Dedicada, com 6 GB ou mais só dela | Funciona sem, mas acha os botões pelo nome, não olhando a tela |
+| **Disco** | 12 GB livres, de preferência em SSD | Com menos, não instala |
+| **Mais** | Internet, microfone e Google Chrome | |
 
 1. Aperte a tecla **Windows**, escreva **powershell** e aperte **Enter**. Não precisa ser como administrador.
 2. Copie esta linha, clique dentro da janela com o botão direito do mouse (isso cola) e aperte **Enter**:
