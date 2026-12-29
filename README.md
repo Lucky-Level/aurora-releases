@@ -13,7 +13,7 @@ Você precisa da chave que vem com a compra e de um computador assim:
 | **Windows** | 10 ou 11, de 64 bits | Não roda em Windows ARM, Mac nem Linux |
 | **Processador** | Intel ou AMD com 4 núcleos ou mais, dos últimos anos | Mais antigo que isso não foi testado |
 | **Memória** | 16 GB | Com 8 GB ela abre, mas fica lenta. Com menos, ela avisa e não recomenda |
-| **Placa de vídeo** | Dedicada, com 6 GB ou mais só dela | Funciona sem, mas acha os botões pelo nome, não olhando a tela |
+| **Placa de vídeo** | Dedicada, com 6 GB ou mais | Também funciona, com mais chance de errar ou não terminar algumas tarefas |
 | **Disco** | 12 GB livres, de preferência em SSD | Com menos, não instala |
 | **Mais** | Internet, microfone e Google Chrome | |
 
